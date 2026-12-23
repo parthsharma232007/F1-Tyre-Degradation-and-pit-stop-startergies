@@ -1,0 +1,96 @@
+{
+  "reference_compound": "medium",
+  "notes": "All values are ApexTyre model assumptions, not official FIA measurements. base_offset_s is the dry lap-time difference versus the reference compound on a fresh set at half-tank; it is scaled by the circuit tyre severity. Degradation is loss(age) = alpha * age + beta * age^2 + gamma * max(0, age - cliff_age_laps)^2, where alpha = alpha_s_per_lap * severity * driver_factor * car_factor + 0.0017 * (track_temp_C - 35). alpha values are fuel-corrected (s/lap). a_limit is the first tyre age where loss reaches DEG_LOSS_LIMIT_S (1.8 s), capped by life_cap_laps.",
+  "compounds": {
+    "soft": {
+      "name": "Soft",
+      "code": "S",
+      "colour": "#FF3B3B",
+      "base_offset_s": -0.70,
+      "alpha_s_per_lap": 0.068,
+      "beta_s_per_lap2": 0.0010,
+      "cliff_age_laps": 16,
+      "cliff_gamma_s_per_lap2": 0.0045,
+      "life_cap_laps": 34,
+      "warmup_penalty_s": 0.32,
+      "max_loss_s": 3.2,
+      "wet_grip_penalty_s": {
+        "dry": 0.0,
+        "light_rain": 7.5,
+        "heavy_rain": 22.0
+      }
+    },
+    "medium": {
+      "name": "Medium",
+      "code": "M",
+      "colour": "#FFD400",
+      "base_offset_s": 0.0,
+      "alpha_s_per_lap": 0.051,
+      "beta_s_per_lap2": 0.0006,
+      "cliff_age_laps": 24,
+      "cliff_gamma_s_per_lap2": 0.0035,
+      "life_cap_laps": 44,
+      "warmup_penalty_s": 0.42,
+      "max_loss_s": 3.2,
+      "wet_grip_penalty_s": {
+        "dry": 0.0,
+        "light_rain": 7.0,
+        "heavy_rain": 21.0
+      }
+    },
+    "hard": {
+      "name": "Hard",
+      "code": "H",
+      "colour": "#E8E8E8",
+      "base_offset_s": 0.55,
+      "alpha_s_per_lap": 0.048,
+      "beta_s_per_lap2": 0.0003,
+      "cliff_age_laps": 34,
+      "cliff_gamma_s_per_lap2": 0.0028,
+      "life_cap_laps": 58,
+      "warmup_penalty_s": 0.05,
+      "max_loss_s": 3.2,
+      "wet_grip_penalty_s": {
+        "dry": 0.0,
+        "light_rain": 6.5,
+        "heavy_rain": 20.0
+      }
+    },
+    "intermediate": {
+      "name": "Intermediate",
+      "code": "I",
+      "colour": "#3DDC84",
+      "base_offset_s": 1.80,
+      "alpha_s_per_lap": 0.045,
+      "beta_s_per_lap2": 0.0007,
+      "cliff_age_laps": 20,
+      "cliff_gamma_s_per_lap2": 0.0035,
+      "life_cap_laps": 36,
+      "warmup_penalty_s": 0.25,
+      "max_loss_s": 3.2,
+      "wet_grip_penalty_s": {
+        "dry": 9.0,
+        "light_rain": 2.5,
+        "heavy_rain": 7.0
+      }
+    },
+    "wet": {
+      "name": "Wet",
+      "code": "W",
+      "colour": "#2E86FF",
+      "base_offset_s": 3.20,
+      "alpha_s_per_lap": 0.050,
+      "beta_s_per_lap2": 0.0007,
+      "cliff_age_laps": 22,
+      "cliff_gamma_s_per_lap2": 0.0035,
+      "life_cap_laps": 38,
+      "warmup_penalty_s": 0.20,
+      "max_loss_s": 3.2,
+      "wet_grip_penalty_s": {
+        "dry": 18.0,
+        "light_rain": 6.5,
+        "heavy_rain": 2.0
+      }
+    }
+  }
+}

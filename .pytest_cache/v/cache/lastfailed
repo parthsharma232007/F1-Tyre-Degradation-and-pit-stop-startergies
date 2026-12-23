@@ -1,0 +1,3 @@
+{
+  "tests/test_tyre_model.py::test_track_wear_scales_loss": true
+}
